@@ -61,8 +61,13 @@ claiming done without proof.
 Those skills are coding-only. Shipproof generalizes the pattern
 to all builder output and adds the two gates production kept demanding:
 **real data or no data**, and an **anti-slop pass** on anything a human
-will see. The research notes, including what was studied and what was
-deliberately not copied, are in
+will see. The anti-slop gate runs on measured data, not taste:
+[references/anti-slop-data.md](references/anti-slop-data.md) lists the
+tells per output type (visual, writing, code, media) with sources,
+evidence tiers, and the measurable check for each — WCAG contrast ratios,
+excess-vocabulary research, detector rules from impeccable and hallmark,
+code-duplication studies. The research notes, including what was studied
+and what was deliberately not copied, are in
 [references/patterns-studied.md](references/patterns-studied.md).
 
 ## Example

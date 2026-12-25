@@ -105,12 +105,25 @@ session, with output you saw.
 
 ## Gate 4 — Anti-slop output
 
-Finished-looking is not finished. Before delivery, run the slop pass:
+Finished-looking is not finished. This gate runs on measured data, not
+taste: `references/anti-slop-data.md` lists the tells per output type
+(visual, writing, code, media), each with its source, evidence tier
+([standard] WCAG, [policy] platform rules, [research] measured studies,
+[detector] deterministic rules from shipped detectors like impeccable and
+hallmark, [heuristic] weakest), and the measurable check that catches it.
 
-- If a stranger could say "an AI made this in one click," find the
-  evidence and fix that part. Generic gradients, decorative arrows,
-  glassy cards, uniform rounded everything, stock icons, filler text,
-  and invented statistics are the usual tells.
+Before delivery, run the slop pass for the type you shipped:
+
+- Run the checks, do not eyeball them: contrast ratios computed, marker
+  words counted, duplication scanned, frames extracted. A check you did
+  not run is a claim you cannot make.
+- Fix every [standard] and [policy] failure. Fix [research] and
+  [detector] tells unless you can name the deliberate reason they stay.
+  [heuristic] tells (decorative arrows, glass cards) are a prompt to look
+  again, never a verdict alone.
+- Score the output 1–5 on Philosophy, Hierarchy, Execution, Specificity,
+  Restraint, Variety (hallmark's pre-emit axes). Any axis under 3 means
+  revise before the gate sweep, and record the scores.
 - Hierarchy must be brave: one thing biggest, the rest clearly smaller.
   Not everything centered, not everything the same weight.
 - Color has a job. One accent, used where it means something — not
@@ -121,9 +134,13 @@ Finished-looking is not finished. Before delivery, run the slop pass:
   actual edge case. One specific detail is worth ten textures.
 - Do not repeat yourself three times: heading, body, and caption must
   not say the same sentence in different words.
+- No tell proves AI made the work, and passing every check does not make
+  it original. Report tells found and fixed, with their tier — never
+  accuse, never guarantee.
 
-Exit criteria: the output could only have been made for this job, with
-this data — swapping in another job's text would break it.
+Exit criteria: the checks for this output type ran, failures are fixed or
+named with reasons, and the output could only have been made for this job,
+with this data — swapping in another job's text would break it.
 
 ## Gate 5 — Review your own work like a stranger
 

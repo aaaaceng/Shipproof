@@ -38,7 +38,16 @@ gate stops the line until it is fixed.
 
 ## Gate 4 — Anti-slop
 
-- [ ] "AI made this in one click" test run; tells fixed.
+Data: `references/anti-slop-data.md` — tells per output type (visual,
+writing, code, media) with source, evidence tier, measurable check.
+
+- [ ] Checks for this output type actually run (contrast computed,
+      marker words counted, duplication scanned, frames extracted).
+- [ ] Every [standard]/[policy] failure fixed; [research]/[detector]
+      tells fixed or named with a deliberate reason; [heuristic] tells
+      treated as look-again prompts, never verdicts.
+- [ ] Pre-emit axes scored 1–5 (Philosophy, Hierarchy, Execution,
+      Specificity, Restraint, Variety); any axis under 3 revised.
 - [ ] One thing biggest; hierarchy brave, not uniform.
 - [ ] One accent color with a job; no decorative gradient/glass/arrows.
 - [ ] One type family; readable at real viewing size.
